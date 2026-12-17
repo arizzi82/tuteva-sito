@@ -202,6 +202,15 @@ nav.main { gap: 6px 18px; }
 .cost-sec { padding-block: 104px 80px; }
 .cta-band .trust { color: #C5CCDD; justify-content: center; margin-top: 22px; }
 .cta-band .trust li::before { color: #7FE0C0; }
+.toc { background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 24px 28px; box-shadow: 0 2px 10px rgba(20,33,61,0.06); }
+.toc .eyebrow { display: block; margin-bottom: 12px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 28px; }
+.toc a { display: block; color: var(--fg); font-weight: 600; text-decoration: none; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.toc a::after { content: " \2193"; color: var(--accent); }
+.toc a:hover { color: var(--accent); }
+section[id] { scroll-margin-top: 120px; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 
 <script type="application/ld+json" id="schema-tuteva">
@@ -236,13 +245,29 @@ nav.main { gap: 6px 18px; }
   <div class="cta-row"><a class="btn btn-wa " href="https://wa.me/393427999404?text=Ciao%20Alessandro%2C%20vorrei%20capire%20se%20la%20mia%20azienda%20%C3%A8%20protetta%20su%20privacy%20e%20cybersicurezza.%20%5BRif%3A%20cybersicurezza-privacy%5D" target="_blank" rel="noopener" data-cta="hero-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 8 19.3l-4.5 1.2z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2.1-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2.1L9 8.5z"/></svg>Scrivimi su WhatsApp</a><a class="btn btn-ghost" href="contatti.html" data-cta="hero-form">Preferisco il modulo</a></div><ul class="trust"><li>Ti rispondo personalmente</li><li>Un solo referente per tutto</li><li>Nord Milano, Groane e Brianza Ovest</li></ul>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" style="padding-top:0;">
+  <nav class="toc" aria-label="In questa pagina">
+    <span class="eyebrow">In questa pagina</span>
+    <ol>
+      <li><a href="#gdpr">Il GDPR riguarda anche la mia azienda?</a></li>
+      <li><a href="#adempimenti">Cosa serve in concreto per il GDPR?</a></li>
+      <li><a href="#errori">Quali sono gli errori pi&ugrave; comuni?</a></li>
+      <li><a href="#servizi">Cosa copre Tuteva su privacy e cyber?</a></li>
+      <li><a href="#nis2">La NIS2 riguarda anche me?</a></li>
+      <li><a href="#come-si-parte">Da dove si parte?</a></li>
+      <li><a href="#domande">DPO, sanzioni e altre domande frequenti</a></li>
+    </ol>
+  </nav>
+</section>
+
+
+<section class="wrap tight" id="gdpr">
   <span class="eyebrow">Privacy (GDPR)</span>
   <h2 style="margin-top:10px;">Il GDPR riguarda anche le piccole aziende</h2>
   <p style="color:var(--fg-muted); margin-top:14px; max-width:680px;">Ogni azienda tratta dati personali: dei dipendenti, dei clienti, dei fornitori, dei contatti che arrivano dal sito. Il Regolamento europeo 2016/679 (GDPR) non chiede di riempire carte, ma di sapere quali dati hai, perch&eacute; li tieni, chi li vede e come li proteggi, e di poterlo dimostrare in caso di controllo o di reclamo.</p>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" id="adempimenti">
   <span class="eyebrow">Gli adempimenti</span>
   <h2 style="margin-top:10px;">Cosa serve in concreto</h2>
   <ul class="list-check" style="margin-top:20px;">
@@ -256,7 +281,7 @@ nav.main { gap: 6px 18px; }
   </ul>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" id="errori">
   <span class="eyebrow">Gli errori pi&ugrave; comuni</span>
   <h2 style="margin-top:10px;">Dove si inciampa pi&ugrave; spesso</h2>
   <ul class="list-check" style="margin-top:20px;">
@@ -267,7 +292,7 @@ nav.main { gap: 6px 18px; }
   </ul>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" id="servizi">
   <span class="eyebrow">Cosa copriamo con i partner</span>
   <h2 style="margin-top:10px;">Privacy, NIS2 e cybersicurezza</h2>
   <ul class="list-check" style="margin-top:20px;">
@@ -278,12 +303,12 @@ nav.main { gap: 6px 18px; }
   </ul>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" id="nis2">
   <span class="eyebrow">La NIS2 riguarda anche te?</span>
   <p style="color:var(--fg-muted); margin-top:10px; max-width:680px;">Dipende da dimensione e settore. Si applica a medie imprese e oltre in settori elencati dalla direttiva e, sempre pi&ugrave; spesso, ai fornitori di queste aziende, che chiedono garanzie ai loro partner. Non tutte le aziende hanno bisogno di tutto: partiamo dalla verifica e ti indico solo ci&ograve; che ti serve davvero.</p>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" id="come-si-parte">
   <span class="eyebrow">Da dove si parte</span>
   <div class="timeline" style="margin-top:20px;">
     <div><h3>Verifica iniziale</h3><p>Vengo da te o ci sentiamo in videochiamata: una serie di domande guidate sulla tua situazione, con risposte semplici.</p></div>
@@ -292,7 +317,7 @@ nav.main { gap: 6px 18px; }
   </div>
 </section>
 
-<section class="wrap tight">
+<section class="wrap tight" id="domande">
   <span class="eyebrow">Domande frequenti</span>
   <h2 style="margin-top:10px;">Le domande che mi fanno pi&ugrave; spesso</h2>
   <h3 style="margin-top:24px;">Sono una piccola azienda: devo nominare un DPO?</h3>
